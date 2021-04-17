@@ -7,6 +7,7 @@
 [Google Test Link](www.google.de)
 
 **Fette Schrift**
+
 _kursive Schrift_
 `$db = new PDO('mysqli: host=xxx; dbname=yyy; charset=UTF8`, 'root', 'geheim');`
 
